@@ -55,6 +55,14 @@
       "featured": true
     },
     {
+      "title": "Measured-Demand Load Calculations: A Brief for Authorities Having Jurisdiction (NEC 220.87 / 120.87)",
+      "description": "A three-page brief for plan reviewers and inspectors: how the measured-demand method works under the 2017 to 2026 editions, how it compares to the optional calculation in 220.83, and exactly what a TrueLoad report puts in front of the reviewer, including its data checks.",
+      "category": "code",
+      "type": "pdf",
+      "file": "Measured-Demand-AHJ-Brief.pdf",
+      "updated": "2026-12-01"
+    },
+    {
       "title": "The Green Button standard",
       "description": "The industry-standard format for utility usage data. If your utility offers \"Download My Data\", this is what you are getting and what it contains.",
       "category": "utility-data",
