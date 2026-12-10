@@ -1,14 +1,16 @@
 ---
 title: How to Get 12 Months of Interval Data From Your Utility
 seoTitle: How to Get Smart Meter Interval Data From a Utility
-description: An NEC 220.87 load calculation needs a year of smart-meter interval data. Here is where to find it, what to ask the utility for, how to read the file, and the pitfalls that make an inspector push back.
+description: How to get a year of smart-meter interval data for an NEC 220.87 load calculation: what to ask for, where to download it, how to read the file.
 category: utility-data
-updated: 2026-09-21
+updated: 2026-12-10
 featured: true
 order: 1
 ---
 
 A measured-demand load calculation under [NEC 220.87](/resources/guides/nec-220-87/) stands on one thing: a year of data showing what the service actually carried. For almost every home with a smart meter, that data already exists. The work is getting it out.
+
+**Short answer: where to download interval usage data.** Sign in to the utility's online account and look under usage for **Green Button**, **Download My Data** or **Export usage**. Choose the smallest interval offered (15-minute if possible), the last 12 months, and CSV or XML. If the utility has no download, the account holder can ask it to send the file, as described below.
 
 ## What you are asking for
 
@@ -39,7 +41,17 @@ Smaller utilities, co-ops and municipals often have no download option but will 
 
 Send it from the email address on the account, or have the customer call and then follow up in writing. Ask for the meter data or AMI group if customer service is unsure. TrueLoad generates this request for you from the project details, so the customer only has to approve it.
 
-Utility-specific instructions: [Green Mountain Power](/resources/guides/green-mountain-power-interval-data/). More utilities are being added.
+Step-by-step guides for specific utilities:
+
+- [PG&E](/resources/guides/pge-interval-data/)
+- [Southern California Edison](/resources/guides/sce-interval-data/)
+- [ComEd](/resources/guides/comed-interval-data/)
+- [Smart Meter Texas](/resources/guides/smart-meter-texas-interval-data/) (Oncor, CenterPoint, AEP Texas, TNMP)
+- [Xcel Energy](/resources/guides/xcel-energy-interval-data/)
+- [National Grid](/resources/guides/national-grid-interval-data/)
+- [Eversource](/resources/guides/eversource-interval-data/)
+- [Con Edison](/resources/guides/con-edison-interval-data/)
+- [Green Mountain Power](/resources/guides/green-mountain-power-interval-data/)
 
 ## Route 3: no smart meter, or no data
 

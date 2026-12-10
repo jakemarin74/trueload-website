@@ -1,7 +1,7 @@
 ---
 title: Can I Install an EV Charger on a 100-Amp Service?
 seoTitle: EV Charger on 100 Amp Service: No Panel Upgrade?
-description: A Level 2 EV charger on a 100-amp panel is often possible without a service upgrade. See how charger size changes the math, how the NEC 220.87 load calculation works, and what to do when it is close.
+description: A Level 2 EV charger on a 100-amp panel is often possible without a service upgrade. How charger size changes the math, and what to do when it is close.
 category: panel-capacity
 audience: homeowner
 updated: 2026-09-21

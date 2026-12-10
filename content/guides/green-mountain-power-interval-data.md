@@ -1,15 +1,28 @@
 ---
 title: How to Get Interval Data From Green Mountain Power
 seoTitle: Green Mountain Power Interval Data Request (AMI)
-description: How Vermont contractors and homeowners request 12 months of 15-minute smart-meter data from Green Mountain Power for an NEC 220.87 load calculation, with a copy-and-paste email.
+description: How to get 12 months of 15-minute smart-meter data from Green Mountain Power for an NEC 220.87 load calculation: download it, or request it by email.
 category: utility-data
-updated: 2026-09-21
+updated: 2026-12-10
 order: 2
 ---
 
-Green Mountain Power (GMP) releases smart-meter interval data to the account holder on request. For an [NEC 220.87 load calculation](/resources/guides/nec-220-87/) you want 12 to 13 months of 15-minute data, which is enough to capture both the winter and the summer peak.
+Green Mountain Power (GMP) customers can download their smart-meter interval data from their online account, or ask GMP to send it. For an [NEC 220.87 load calculation](/resources/guides/nec-220-87/) you want 12 to 13 months of 15-minute data, which is enough to capture both the winter and the summer peak.
 
-## The process
+## Download it from the GMP account
+
+The account holder can download it themselves, a month at a time.
+
+1. Sign in at greenmountainpower.com and open **Usage** from the **My Account** menu.
+2. Scroll to **"Would you like to download this info?"** and choose **View advanced export options**.
+3. Pick a start date and an end date up to 30 days later (the longest one export allows), choose **CSV**, and press **Download Usage**.
+4. Repeat, stepping back a month at a time, until you have the last 12 months. That is about 13 files.
+
+On the TrueLoad upload page, upload all the files together. They are combined for you, so there is no need to stitch them into one.
+
+## Or ask GMP to send it
+
+If downloading month by month is not practical, the account holder can ask GMP for the file:
 
 1. Give your customer the email below.
 2. The customer sends it to GMP from their own email address, **copying you**, so GMP knows where to send the file.

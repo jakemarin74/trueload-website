@@ -1,7 +1,7 @@
 ---
 title: What Inspectors Want to See in a 220.87 Load Calculation
 seoTitle: What Inspectors Want in a 220.87 Load Calculation
-description: A measured-demand load calculation gets approved when the reviewer can follow it in two minutes. The eight things an AHJ looks for in a 220.87 submission for a heat pump or EV charger permit, and the questions to settle before your first one.
+description: A 220.87 load calculation gets approved when the reviewer can follow it in two minutes. The eight things an AHJ looks for on heat pump and EV permits.
 category: code
 updated: 2026-09-21
 order: 3

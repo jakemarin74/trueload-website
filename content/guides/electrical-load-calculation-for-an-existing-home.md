@@ -1,7 +1,7 @@
 ---
 title: Electrical Load Calculation for an Existing Home: The Four Methods
 seoTitle: Electrical Load Calculation for an Existing Home
-description: Adding a heat pump, EV charger or range to an existing service means a load calculation for the permit. The four NEC methods compared, what each one needs, how long it takes, and which to try first.
+description: Adding a heat pump, EV charger or range to an existing home? The four NEC load calculation methods compared: what each needs and which to try first.
 category: code
 updated: 2026-09-21
 order: 4

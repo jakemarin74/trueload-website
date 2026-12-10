@@ -1,10 +1,10 @@
 ---
 title: Can a 100-Amp Panel Handle a Heat Pump?
 seoTitle: Can a 100 Amp Panel Handle a Heat Pump?
-description: Usually yes. A heat pump draws less than most people expect, and most 100-amp services have more room than a worst-case calculation shows. Here are the real numbers, what actually causes problems, and how to document it for a permit.
+description: Usually yes. A heat pump draws less than most people expect. The real numbers, what actually overloads a 100-amp service, and how to document it for a permit.
 category: panel-capacity
 audience: homeowner
-updated: 2026-09-21
+updated: 2026-12-10
 order: 2
 ---
 
@@ -21,6 +21,8 @@ Always use the nameplate of the equipment being installed. As a rough guide:
 | Central ducted heat pump, 2–4 ton | 25–50 A, 240 V | 4–8 kW |
 | Electric resistance backup strips | 30–100 A, 240 V | 5–20 kW |
 | Heat pump water heater, 240 V | 30 A | up to 4.5 kW with elements on |
+
+How to read the equipment's nameplate, and which number goes in the calculation, is covered in [how many amps does a heat pump use](/resources/guides/how-many-amps-does-a-heat-pump-use/).
 
 Two things stand out. A heat pump replacing a central air conditioner often adds very little, because the AC it replaces drew a similar amount. And the backup heat strips can draw more than the rest of the house combined.
 
@@ -58,6 +60,16 @@ Under the 2020 and 2023 editions, the [220.83 method](/resources/guides/nec-220-
 Inspectors increasingly want a formal calculation before approving a heat pump on an existing service. With twelve months of utility interval data, the 220.87 calculation takes minutes and does not require a site visit to inventory appliances. [What inspectors want to see in a 220.87 report](/resources/guides/what-inspectors-want-in-a-220-87-report/) covers the submission itself.
 
 Want a quick check first? Try the [panel capacity calculator](/resources/calculator/).
+
+## Quick answers
+
+**Can you run a heat pump on a 100-amp service?** In most homes, yes. Whether it fits comes down to the home's measured peak, taken at 125 percent, plus the new equipment. In the example above a 3-ton heat pump brings the total to 80 amps.
+
+**Does a heat pump need a 200-amp panel?** Not by itself. The usual reason a 100-amp service comes out short is large electric backup heat, or a traditional calculation that counts every appliance at nameplate.
+
+**What about a heat pump and an EV charger together?** Add both to the same calculation. If the total is close, a load-management device on the charger is the usual answer. See [EV charger on 100-amp service](/resources/guides/ev-charger-on-100-amp-service/).
+
+**Who decides?** The local inspector (the AHJ). A calculation based on a year of measured demand is part of the code, and a clear report makes it easy to approve.
 
 ---
 

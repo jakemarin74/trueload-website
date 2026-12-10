@@ -1,7 +1,7 @@
 ---
 title: Do I Really Need a Panel Upgrade? What to Ask Before You Pay for One
 seoTitle: Do I Need a Panel Upgrade? How to Check First
-description: Told your 100-amp panel can't take a heat pump or EV charger? Most homes use far less power than the estimate assumes. Here is how your contractor can check your real usage with smart-meter data, and what to send them.
+description: Told your 100-amp panel can't take a heat pump or EV charger? Most homes use far less than the estimate assumes. How to check real usage with smart-meter data.
 category: panel-capacity
 audience: homeowner
 updated: 2026-09-21

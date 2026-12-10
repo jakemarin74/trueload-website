@@ -27,7 +27,19 @@
   </url>
   <url>
     <loc>https://trueloadapp.com/resources/guides/can-a-100-amp-panel-handle-a-heat-pump/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/comed-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/con-edison-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,32 +62,74 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://trueloadapp.com/resources/guides/eversource-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://trueloadapp.com/resources/guides/green-mountain-power-interval-data/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/how-many-amps-does-a-heat-pump-use/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trueloadapp.com/resources/guides/how-to-get-interval-data-from-your-utility/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/national-grid-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trueloadapp.com/resources/guides/nec-220-83-vs-220-87/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trueloadapp.com/resources/guides/nec-220-87/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/pge-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/sce-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/smart-meter-texas-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trueloadapp.com/resources/guides/what-inspectors-want-in-a-220-87-report/</loc>
     <lastmod>2026-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trueloadapp.com/resources/guides/xcel-energy-interval-data/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
